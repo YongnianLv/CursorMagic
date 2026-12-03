@@ -1,0 +1,22 @@
+# ── 反编译中间产物（体积大 / 含第三方二进制，不入库）──
+/extracted/
+_inner_strings.txt
+_cjk.txt
+_app_symbols.txt
+
+# ── 可执行文件与二进制 ──
+*.exe
+*.dll
+*.pyd
+
+# ── Python 缓存 ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── 本地工具目录 ──
+.workbuddy/
+.vscode/
+.idea/
